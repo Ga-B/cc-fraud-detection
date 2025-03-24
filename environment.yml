@@ -2,20 +2,20 @@ name: project-cc-fraud-detection
 channels:
   - conda-forge
 dependencies:
-  - pip
-  - ipykernel
-  - typer
-  - loguru
-  - tqdm
-  - ruff
-  - pytest
-  - python-dotenv
-  - mkdocs
-  - matplotlib
-  - imbalanced-learn
-  - ydata-profiling=4.15.1
   - autogluon=1.4.0
   - dtale=3.18.2
+  - imbalanced-learn
+  - ipykernel
+  - loguru
+  - matplotlib
+  - mkdocs
+  - pip
+  - pytest
+  - python-dotenv
+  - ruff
   - seaborn
+  - tqdm
+  - typer
+  - ydata-profiling=4.15.1
   - pip:
     - -e .
